@@ -4,11 +4,10 @@ def matrix_factorization_sgd_step(U: list, V: list, r: float, lr: float, reg: fl
     """
     Returns the updated user and item vectors in a two-item list.
     """
-    user = np.asarray(U, dtype=float)
-    item = np.asarray(V, dtype=float)
-    error = r - np.dot(user, item)
+    U = np.array(U, dtype=float)
+    V = np.array(V, dtype=float)
+    e = r - float(U @ V)
+    U_new = U + lr * (e * V - reg * U)
+    V_new = V + lr * (e * U - reg * V)
 
-    new_user = user + lr * (error * item - reg * user)
-    new_item = item + lr * (error * user - reg * item)
-
-    return [new_user.tolist(), new_item.tolist()]
+    return [U_new.tolist(), V_new.tolist()]
