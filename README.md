@@ -22,6 +22,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | Problem | Description |
 |---|---|
 | [Anchor Box Generation](https://www.tensortonic.com/problems/anchor-box-generation?utm_source=github&utm_medium=community&utm_campaign=solutions) | Generate object-detection anchor boxes across a feature grid for every scale and aspect-ratio combination. |
+| [Compute Confusion Matrix with Normalization](https://www.tensortonic.com/problems/confusion-matrix-norm?utm_source=github&utm_medium=community&utm_campaign=solutions) | Build a multiclass confusion matrix and optionally normalize counts by true-class rows or predicted-class columns. |
 | [Implement Cosine Similarity](https://www.tensortonic.com/problems/cosine-similarity?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement cosine similarity from scratch with NumPy. Covers dot products, Euclidean norms and zero-vector handling, with tests in the browser. |
 | [Decision Tree Best Split](https://www.tensortonic.com/problems/decision-tree-split?utm_source=github&utm_medium=community&utm_campaign=solutions) | Find the best decision-tree split by evaluating candidate feature thresholds and selecting the largest impurity reduction. |
 | [Compute Entropy for a Node](https://www.tensortonic.com/problems/entropy-node?utm_source=github&utm_medium=community&utm_campaign=solutions) | Compute decision-tree node entropy from class labels using empirical class probabilities and base-two logarithms. |
